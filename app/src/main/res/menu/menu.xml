@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/opt1"
+        android:title="Registro">
+
+    </item>
+
+    <item
+        android:id="@+id/opt2"
+        android:title="Ver">
+
+    </item>
+
+    <item
+        android:id="@+id/opt3"
+        android:title="Modificar">
+    </item>
+
+    <item
+        android:id="@+id/opt4"
+        android:title="Eliminar"
+        app:showAsAction="always"
+        android:icon="@drawable/eliminar"/>
+
+    <item
+        android:id="@+id/opt5"
+        android:title="Cerrar Sesion"
+        app:showAsAction="always"
+        android:icon="@drawable/log_out"/>
+
+    <item
+        android:id="@+id/opt6"
+        android:title="Creadores"/>
+
+    <item
+        android:id="@+id/opt7"
+        android:title="Contacto"/>
+
+</menu>

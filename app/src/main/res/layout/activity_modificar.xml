@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/modificar"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:paddingLeft="16dp"
+    android:paddingRight="16dp"
+    android:background="#e7c196"
+    tools:context=".modificar"
+    android:fitsSystemWindows="true">
+
+
+    <include
+        android:id="@+id/toolbar"
+        layout="@layout/toolbar">
+
+    </include>
+
+    <EditText
+        android:layout_marginTop="5dp"
+        android:id="@+id/nombreMod"
+        android:background="@color/textos"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:hint="nombre"
+        android:textColorHint="@color/white"
+        android:inputType="text"
+        android:textColor="@color/white"
+        android:gravity="center"/>
+
+    <EditText
+        android:layout_marginTop="5dp"
+        android:id="@+id/correoMod"
+        android:background="@color/textos"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="correo"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:gravity="center"/>
+
+    <EditText
+        android:layout_marginTop="5dp"
+        android:id="@+id/numtelMod"
+        android:background="@color/textos"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:inputType="number"
+        android:hint="telefono"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:gravity="center"/>
+
+    <EditText
+        android:layout_marginTop="5dp"
+        android:id="@+id/fechpedMod"
+        android:background="@color/textos"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:inputType="date"
+        android:hint="fecha del pedido"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:gravity="center"/>
+
+    <EditText
+        android:layout_marginTop="5dp"
+        android:id="@+id/horapedMod"
+        android:background="@color/textos"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:inputType="time"
+        android:hint="hora del pedido"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:gravity="center"/>
+
+    <Spinner
+        android:layout_marginTop="5dp"
+        android:id="@+id/tipobebidaMod"
+        android:background="@color/textos"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:gravity="center"/>
+
+    <Spinner
+        android:layout_marginTop="5dp"
+        android:id="@+id/sizeMod"
+        android:background="@color/textos"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:gravity="center"/>
+
+    <LinearLayout
+        android:layout_marginTop="5dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@color/textos">
+
+        <CheckBox
+            android:id="@+id/llevarcheckMod"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:layout_marginTop="5dp"
+            android:layout_weight=".1"
+            android:scaleY="1"
+            android:scaleX="1"
+            app:buttonTint="@null"
+            android:button="@drawable/custom_checkbox"
+            android:background="@android:color/transparent"
+            android:textColor="@color/white"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/textView"
+
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center_vertical"
+            android:text="para llevar?"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"/>
+    </LinearLayout>
+
+    <EditText
+        android:layout_marginTop="5dp"
+        android:id="@+id/observacionesMod"
+        android:background="@color/textos"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:inputType="text"
+        android:hint="observaciones"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:gravity="center"/>
+
+    <EditText
+        android:layout_marginTop="5dp"
+        android:id="@+id/totalMod"
+        android:background="@color/textos"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_weight="1"
+        android:ems="10"
+        android:inputType="number"
+        android:hint="total"
+        android:textColorHint="@color/white"
+        android:textColor="@color/white"
+        android:gravity="center" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_marginTop="5dp"
+            android:id="@+id/btnPrev"
+            android:backgroundTint="#c57938"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_weight="1"
+            android:text="Previous" />
+
+        <Button
+            android:layout_marginTop="5dp"
+            android:id="@+id/btnSaveCh"
+            android:backgroundTint="#382417"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Save Changes"
+            android:gravity="center"/>
+
+        <Button
+            android:layout_marginTop="5dp"
+            android:id="@+id/btnNext"
+            android:backgroundTint="#c57938"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Next"
+            android:gravity="center"/>
+    </LinearLayout>
+</LinearLayout>
