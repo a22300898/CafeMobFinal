@@ -146,6 +146,20 @@ class modificar : AppCompatActivity() {
         return head
     }
 
+    private fun validarCampos(): Boolean {
+        val hayVacios = NombreMOD.text.isEmpty() ||
+                CorreoMOD.text.isEmpty() ||
+                NumTelMOD.text.isEmpty() ||
+                TotalMOD.text.isEmpty() ||
+                FechapedMOD.text.isEmpty() ||
+                HorapedMOD.text.isEmpty()
+
+        if (hayVacios) {
+            Toast.makeText(this, "Faltan datos", Toast.LENGTH_LONG).show()
+            return false
+        }
+        return true
+    }
     private fun displayCurrentNode() {
         currentNode?.let { node ->
             val data = node.itemData
@@ -177,6 +191,7 @@ class modificar : AppCompatActivity() {
     }
 
     private fun saveCurrentNode() {
+        if (!validarCampos()) return
         currentNode?.let { node ->
             val nombreOrig = node.itemData.nombre
             val fechpeOrig = node.itemData.fechpe

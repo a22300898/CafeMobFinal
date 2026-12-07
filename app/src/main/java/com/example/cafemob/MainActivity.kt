@@ -83,6 +83,16 @@ class MainActivity : AppCompatActivity() {
     }
 
     fun guardar() {
+        if (Nombre.text.toString().isEmpty() ||
+            Correo.text.toString().isEmpty() ||
+            NumTel.text.toString().isEmpty() ||
+            Fechaped.text.toString().isEmpty() ||
+            Horaped.text.toString().isEmpty() ||
+            Total.text.toString().isEmpty()
+        ) {
+            Toast.makeText(this, "Faltan datos", Toast.LENGTH_SHORT).show()
+            return
+        }
         val info = datos(
             nombre = Nombre.text.toString(),
             correo = Correo.text.toString(),
